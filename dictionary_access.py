@@ -1,3 +1,3 @@
-data = {"name": "John", "age": 25}
+data = {"Name": "John", "age": 25}
 
 print(data["Name"])
