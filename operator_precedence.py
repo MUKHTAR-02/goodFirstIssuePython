@@ -1,2 +1,2 @@
-result = 10 + 5 * 2
-print(result == 30)
+result = (10 + 5) * 2
+print(result)

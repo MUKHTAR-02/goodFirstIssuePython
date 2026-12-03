@@ -1,3 +1,3 @@
 text = "Python"
 
-print(text.length())
+print(len(text))

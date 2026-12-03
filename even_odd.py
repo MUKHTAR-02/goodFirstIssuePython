@@ -1,6 +1,6 @@
-num = 5
+num =int(input("Enter a Number: "))
 
-if num % 2 = 0:
+if num % 2 == 0:
     print("Odd")
 else:
     print("Even")

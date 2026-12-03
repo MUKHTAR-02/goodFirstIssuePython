@@ -1,4 +1,6 @@
 a = 10
-b = 0
+b = 2 
 
 print(a / b)
+
+#Divisible zero is infinity
