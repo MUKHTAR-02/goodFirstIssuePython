@@ -1,6 +1,6 @@
-age = 20
+age=int(input("Enter your age: "))
 
-if age <= 18:
+if age >= 18:
     print("Adult")
 else:
-    print("Adult")
+    print("Not an Adult")

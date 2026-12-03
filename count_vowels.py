@@ -1,13 +1,12 @@
-text = "hello"
+text=input("Enter the word: ")
 count = 0
+vowel = "aeiou"
+for char in text.lower():
+    if char in vowel:
 
-for char in text:
-    if char == "a" or "e" or "i" or "o" or "u":
-        count += 1 
+     count +=1
 
-
-print(count)
-
+print("Number of vowels: ",count)
 # either ways
 # in aeiou
 # char in every

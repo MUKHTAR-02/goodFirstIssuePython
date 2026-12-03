@@ -1,5 +1,7 @@
 a = "hello"
-b = "Hello"
+b = "hello"
 
 if a == b:
     print("Same")
+else:
+    print("Not same")
